@@ -21,7 +21,7 @@ Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama ata
 
 C. Pemilihan Lisensi Distribusi
 Jenis Lisensi Yang Dipilih: MIT License
-Alasan Pemilihan Lisensi: Saya memilih MIT License karna, MIT License memang mengizinkan siapa saja untuk menggunakan, memodifikasi, mendistribusikan, bahkan menjual kembali software tersebut secara komersial. Namun, lisensi MIT memiliki syarat mutlak, yaitu Andi wajib menyertakan teks lisensi asli dan hak cipta (copyright notice) milik Budi di dalam software yang ia distribusikan atau jual. Karena Andi menghapus identitas Budi, mengubah nama logo menjadi brand-nya sendiri, dan mengklaimnya sebagai karyanya sendiri tanpa izin, Andi telah melanggar ketentuan lisensi tersebut (pelanggaran kontrak lisensi dan hak moral pencipta).
+Alasan Pemilihan Lisensi: Saya memilih MIT License karna, MIT License memang mengizinkan siapa saja untuk menggunakan, memodifikasi, mendistribusikan, bahkan menjual kembali software tersebut secara komersial.
 Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):
 
 MIT License
