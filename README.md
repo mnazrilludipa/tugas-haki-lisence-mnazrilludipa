@@ -14,7 +14,7 @@ Merek (Trademark):
 Nama Brand: KasirKu
 Logo & Elemen Visual: Logo ikon Struk belanja dengan warna biru dan putih.
 
-<img src="IMG-20261127-WA0069.jpg"></img>
+<img src="IMG-20261127-WA0069.jpg" width="300">
 
 Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama atau logo yang membingungkan konsumen.
 
