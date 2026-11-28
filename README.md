@@ -24,7 +24,7 @@ Kode Sumber (Source Code) HTML, CSS untuk antarmuka pengguna (frontend) dan SQL 
 
 <u>MIT License</u>
 
-<h4>Copyright (c) 2026 Nisa Nurjanah</h4>
+<h4>Copyright (c) 2026 Muhamad Nazril Ludipa</h4>
 
 <em>Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
