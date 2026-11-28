@@ -3,6 +3,7 @@ Nama Aplikasi / Software: KasirKu
 Kategori Produk: Aplikasi Kasir & Manajemen Stok UMKM 
 Deskripsi Singkat Fungsi Aplikasi:
 KasirKu ini dibuat untuk menggantikan pencatatan transaksi secara manual sehingga proses penjualan dapat dilakukan dengan lebih cepat dan data transaksi lebih mudah disimpan serta dicari kembali.
+
 B. Analisis Perlindungan HAKI Produk
 Hak Cipta (Copyright):
 Objek Yang Dilindungi:
